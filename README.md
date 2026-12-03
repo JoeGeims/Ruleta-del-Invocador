@@ -14,7 +14,7 @@ Enlace de despliegue actual: https://ruleta-del-invocador.jorgedios03.workers.de
 ## Cómo se hizo
 El proyecto está construido como una aplicación web en **React** sobre **Vite**, usando **Oxlint** para mantener el código limpio y controlado. La lógica se divide en componentes y datos para sortear campeones, estilos y builds de forma rápida en el navegador, con control de versiones en **Git / GitHub** y despliegue continuo en **Cloudflare**.
 
-## Mapa de cómo lo hice en dos días (bitácora de sprint)
+## Bitácora de sprint
 
 Día 1 — Base, mecánicas y primer prototipo
 - Mañana: boceto de la idea (ruleta de campeón + estilo como *Burst*, *DPS* o *Frontline* + build) y creación del proyecto con Vite y React.
@@ -42,4 +42,4 @@ Para compilar la versión de producción:
 npm run build
 
 ## Autor
-Jorge Diosnel Cortesi (JoeGeims)
+Jorge Cortesi (JoeGeims)

@@ -3,11 +3,11 @@ import path from 'path';
 
 async function descargarDatos() {
     try {
-        console.log("⏳ Buscando la última versión de LoL...");
+        console.log("Buscando la última versión de LoL...");
         const resVersiones = await fetch('https://ddragon.leagueoflegends.com/api/versions.json');
         const versiones = await resVersiones.json();
         const ultimaVersion = versiones[0];
-        console.log(`✅ Última versión: ${ultimaVersion}`);
+        console.log(`Última versión: ${ultimaVersion}`);
 
         // --- CAMPEONES ---
         const resCampeones = await fetch(`https://ddragon.leagueoflegends.com/cdn/${ultimaVersion}/data/es_MX/champion.json`);
@@ -94,10 +94,10 @@ async function descargarDatos() {
 
         fs.writeFileSync(path.join(process.cwd(), 'src', 'data', 'runas.js'), `export const runas = ${JSON.stringify(runasArray, null, 2)};\n`);
 
-        console.log(`🎉 ¡Éxito! ${campeonesLimpios.length} campeones, ${itemsLimpios.length} ítems y ${runasArray.length} runas.`);
+        console.log(`Éxito! ${campeonesLimpios.length} campeones, ${itemsLimpios.length} ítems y ${runasArray.length} runas.`);
 
     } catch (error) {
-        console.error("❌ Error:", error);
+        console.error("Error:", error);
     }
 }
 

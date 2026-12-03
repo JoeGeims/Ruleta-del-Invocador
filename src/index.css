@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Spiegel:wght@400;600&display=swap');
+
+:root {
+    --bg-dark: #010A13;
+    --bg-panel: #091428;
+    --gold-light: #F0E6D2;
+    --gold-main: #C8AA6E;
+    --gold-dark: #785A28;
+    --magic-blue: #0AC8B9;
+    --font-title: 'Cinzel', serif;
+    --font-body: 'Spiegel', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: radial-gradient(circle at center, #0A1428 0%, #010A13 100%);
+    color: var(--gold-light);
+    font-family: var(--font-body);
+    min-height: 100vh;
+}
+
+/* Layout Principal */
+.app-container { display: flex; flex-direction: column; min-height: 100vh; }
+.main-content { flex: 1; padding: 40px; display: flex; justify-content: center; align-items: flex-start; }
+
+/* Navbar Superior */
+.navbar { 
+    background: var(--bg-panel); 
+    border-bottom: 1px solid var(--gold-dark); 
+    padding: 0 30px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    height: 70px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.nav-logo {
+    font-family: var(--font-title);
+    color: var(--gold-main);
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.nav-links { display: flex; gap: 30px; list-style: none; }
+
+.nav-links a { 
+    color: var(--gold-main); 
+    text-decoration: none; 
+    font-family: var(--font-title); 
+    font-weight: bold; 
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover { color: var(--magic-blue); }
+
+/* Componentes UI (Botones, Paneles) */
+.panel { 
+    background: var(--bg-panel); 
+    border: 1px solid var(--gold-dark); 
+    padding: 30px; 
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.5);
+}
+
+.btn-hextech { 
+    background: linear-gradient(180deg, var(--gold-dark) 0%, #010A13 100%); 
+    border: 2px solid var(--gold-main); 
+    color: var(--gold-main); 
+    padding: 12px 30px; 
+    font-family: var(--font-title); 
+    font-size: 1rem;
+    text-transform: uppercase;
+    cursor: pointer; 
+    transition: all 0.3s; 
+}
+
+.btn-hextech:hover { 
+    background: var(--gold-main); 
+    color: var(--bg-dark); 
+    box-shadow: 0 0 15px rgba(200, 170, 110, 0.5);
+}
+/* Contenedor que ocupa toda la pantalla pero está detrás de todo */
+.background-art {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1; /* Lo manda al fondo */
+    pointer-events: none; /* ¡CLAVE! Evita que las imágenes bloqueen los clics de los botones */
+    overflow: hidden; /* Evita que salgan barras de scroll */
+}
+
+/* Estilos generales para ambas imágenes */
+.bg-img {
+    position: absolute;
+    bottom: 0; /* Pegadas abajo */
+    height: 85vh; /* Ocupan el 85% del alto de la pantalla */
+    opacity: 0.25; /* Opacidad baja para que no molesten a la vista (ajustalo a gusto) */
+    filter: drop-shadow(0px 0px 20px rgba(10, 200, 185, 0.2)); /* Un leve brillo mágico azul */
+    transition: opacity 0.3s ease;
+}
+
+/* Posicionamiento específico de la izquierda */
+.bg-left {
+    left: -5%; /* Un poquito fuera de la pantalla para que se vea natural */
+}
+
+/* Posicionamiento específico de la derecha */
+.bg-right {
+    right: -5%;
+    /* transform: scaleX(-1);  <-- Descomentá esta línea si querés que la imagen de la derecha sea un espejo de la izquierda */
+}
+
+/* En celulares, las ocultamos para que no tapen la interfaz */
+@media (max-width: 768px) {
+    .background-art {
+        display: none;
+    }
+}

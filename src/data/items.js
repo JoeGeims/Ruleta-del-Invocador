@@ -1,6 +1,6 @@
 export const items = [
   {
-    "id": "2065.png",
+    "id": "2065",
     "name": "Canto de Guerra de Shurelya",
     "tags": [
       "SpellDamage",
@@ -14,7 +14,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2065.png"
   },
   {
-    "id": "2501.png",
+    "id": "2501",
     "name": "Cota Sangrienta del Soberano",
     "tags": [
       "Health",
@@ -24,7 +24,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2501.png"
   },
   {
-    "id": "2502.png",
+    "id": "2502",
     "name": "Desesperación Eterna",
     "tags": [
       "Health",
@@ -36,7 +36,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2502.png"
   },
   {
-    "id": "2503.png",
+    "id": "2503",
     "name": "Antorcha de Fuegoscuro",
     "tags": [
       "SpellDamage",
@@ -48,7 +48,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2503.png"
   },
   {
-    "id": "2504.png",
+    "id": "2504",
     "name": "Rukerno Kaénico",
     "tags": [
       "Health",
@@ -59,7 +59,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2504.png"
   },
   {
-    "id": "2510.png",
+    "id": "2510",
     "name": "Ocaso y Alba",
     "tags": [
       "Health",
@@ -72,7 +72,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2510.png"
   },
   {
-    "id": "2512.png",
+    "id": "2512",
     "name": "Proyectiles Cazademonios",
     "tags": [
       "CriticalStrike",
@@ -84,7 +84,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2512.png"
   },
   {
-    "id": "2517.png",
+    "id": "2517",
     "name": "Hambre Infinita",
     "tags": [
       "Damage",
@@ -97,7 +97,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2517.png"
   },
   {
-    "id": "2520.png",
+    "id": "2520",
     "name": "Rompebastiones",
     "tags": [
       "Damage",
@@ -108,7 +108,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2520.png"
   },
   {
-    "id": "2522.png",
+    "id": "2522",
     "name": "Actualizador",
     "tags": [
       "SpellDamage",
@@ -119,7 +119,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2522.png"
   },
   {
-    "id": "2523.png",
+    "id": "2523",
     "name": "Hexóptica C44",
     "tags": [
       "Damage",
@@ -129,7 +129,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2523.png"
   },
   {
-    "id": "2524.png",
+    "id": "2524",
     "name": "Flautas de Bandle",
     "tags": [
       "Health",
@@ -143,7 +143,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2524.png"
   },
   {
-    "id": "2525.png",
+    "id": "2525",
     "name": "Arnés de Protoplasma",
     "tags": [
       "Health",
@@ -155,7 +155,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2525.png"
   },
   {
-    "id": "2526.png",
+    "id": "2526",
     "name": "Tiara Susurrante",
     "tags": [
       "Health",
@@ -166,7 +166,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2526.png"
   },
   {
-    "id": "3003.png",
+    "id": "3003",
     "name": "Báculo del Arcángel",
     "tags": [
       "SpellDamage",
@@ -177,7 +177,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3003.png"
   },
   {
-    "id": "3004.png",
+    "id": "3004",
     "name": "Manamune",
     "tags": [
       "Damage",
@@ -190,7 +190,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3004.png"
   },
   {
-    "id": "3006.png",
+    "id": "3006",
     "name": "Grebas del Berserker",
     "tags": [
       "AttackSpeed",
@@ -200,7 +200,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3006.png"
   },
   {
-    "id": "3026.png",
+    "id": "3026",
     "name": "Ángel Guardián",
     "tags": [
       "Armor",
@@ -210,7 +210,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3026.png"
   },
   {
-    "id": "3031.png",
+    "id": "3031",
     "name": "Filo del Infinito",
     "tags": [
       "CriticalStrike",
@@ -220,7 +220,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3031.png"
   },
   {
-    "id": "3032.png",
+    "id": "3032",
     "name": "Flechas Salvajes de Yun Tal",
     "tags": [
       "Damage",
@@ -231,7 +231,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3032.png"
   },
   {
-    "id": "3033.png",
+    "id": "3033",
     "name": "Recordatorio Mortal",
     "tags": [
       "Damage",
@@ -242,7 +242,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3033.png"
   },
   {
-    "id": "3036.png",
+    "id": "3036",
     "name": "Recuerdos de Lord Dominik",
     "tags": [
       "Damage",
@@ -253,7 +253,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3036.png"
   },
   {
-    "id": "3046.png",
+    "id": "3046",
     "name": "Bailarín Espectral",
     "tags": [
       "CriticalStrike",
@@ -264,7 +264,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3046.png"
   },
   {
-    "id": "3047.png",
+    "id": "3047",
     "name": "Punteras de Acero Revestidas",
     "tags": [
       "Armor",
@@ -274,7 +274,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3047.png"
   },
   {
-    "id": "3050.png",
+    "id": "3050",
     "name": "Convergencia de Zeke",
     "tags": [
       "Health",
@@ -286,7 +286,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3050.png"
   },
   {
-    "id": "3053.png",
+    "id": "3053",
     "name": "Guantelete de Sterak",
     "tags": [
       "Health",
@@ -297,7 +297,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3053.png"
   },
   {
-    "id": "3065.png",
+    "id": "3065",
     "name": "Apariencia Espiritual",
     "tags": [
       "Health",
@@ -310,7 +310,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3065.png"
   },
   {
-    "id": "3068.png",
+    "id": "3068",
     "name": "Égida de Fuego Solar",
     "tags": [
       "Health",
@@ -322,7 +322,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3068.png"
   },
   {
-    "id": "3071.png",
+    "id": "3071",
     "name": "Cuchilla Oscura",
     "tags": [
       "Health",
@@ -337,7 +337,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3071.png"
   },
   {
-    "id": "3072.png",
+    "id": "3072",
     "name": "La Sanguinaria",
     "tags": [
       "Damage",
@@ -347,7 +347,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3072.png"
   },
   {
-    "id": "3073.png",
+    "id": "3073",
     "name": "Placa Hexperimental",
     "tags": [
       "Health",
@@ -361,7 +361,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3073.png"
   },
   {
-    "id": "3074.png",
+    "id": "3074",
     "name": "Hidra Voraz",
     "tags": [
       "Damage",
@@ -374,7 +374,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3074.png"
   },
   {
-    "id": "3075.png",
+    "id": "3075",
     "name": "Cota de Espinas",
     "tags": [
       "Health",
@@ -384,7 +384,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3075.png"
   },
   {
-    "id": "3078.png",
+    "id": "3078",
     "name": "Fuerza de la Trinidad",
     "tags": [
       "Health",
@@ -399,7 +399,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3078.png"
   },
   {
-    "id": "3083.png",
+    "id": "3083",
     "name": "Armadura de Warmog",
     "tags": [
       "Health",
@@ -409,7 +409,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3083.png"
   },
   {
-    "id": "3084.png",
+    "id": "3084",
     "name": "Corazón de Acero",
     "tags": [
       "Health",
@@ -419,7 +419,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3084.png"
   },
   {
-    "id": "3085.png",
+    "id": "3085",
     "name": "Huracán de Runaan",
     "tags": [
       "CriticalStrike",
@@ -431,7 +431,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3085.png"
   },
   {
-    "id": "3087.png",
+    "id": "3087",
     "name": "Navaja de Statikk",
     "tags": [
       "Damage",
@@ -444,7 +444,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3087.png"
   },
   {
-    "id": "3089.png",
+    "id": "3089",
     "name": "Sombrero Mortífero de Rabadon",
     "tags": [
       "SpellDamage"
@@ -453,7 +453,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3089.png"
   },
   {
-    "id": "3091.png",
+    "id": "3091",
     "name": "Al Filo de la Cordura",
     "tags": [
       "SpellBlock",
@@ -465,7 +465,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3091.png"
   },
   {
-    "id": "3094.png",
+    "id": "3094",
     "name": "Cañón de Fuego Rápido",
     "tags": [
       "CriticalStrike",
@@ -476,7 +476,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3094.png"
   },
   {
-    "id": "3095.png",
+    "id": "3095",
     "name": "Filo de la Tormenta",
     "tags": [
       "Damage",
@@ -488,7 +488,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3095.png"
   },
   {
-    "id": "3100.png",
+    "id": "3100",
     "name": "Maldición del Liche",
     "tags": [
       "SpellDamage",
@@ -500,7 +500,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3100.png"
   },
   {
-    "id": "3102.png",
+    "id": "3102",
     "name": "Velo de la Banshee",
     "tags": [
       "SpellBlock",
@@ -510,7 +510,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3102.png"
   },
   {
-    "id": "3107.png",
+    "id": "3107",
     "name": "Redención",
     "tags": [
       "SpellDamage",
@@ -522,7 +522,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3107.png"
   },
   {
-    "id": "3109.png",
+    "id": "3109",
     "name": "Promesa del Caballero",
     "tags": [
       "Health",
@@ -537,7 +537,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3109.png"
   },
   {
-    "id": "3110.png",
+    "id": "3110",
     "name": "Corazón de Hielo",
     "tags": [
       "Armor",
@@ -550,7 +550,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3110.png"
   },
   {
-    "id": "3111.png",
+    "id": "3111",
     "name": "Botas de Mercurio",
     "tags": [
       "Boots",
@@ -561,7 +561,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3111.png"
   },
   {
-    "id": "3115.png",
+    "id": "3115",
     "name": "Diente de Nashor",
     "tags": [
       "AttackSpeed",
@@ -573,7 +573,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3115.png"
   },
   {
-    "id": "3116.png",
+    "id": "3116",
     "name": "Cetro de Cristal de Rylai",
     "tags": [
       "Health",
@@ -584,16 +584,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3116.png"
   },
   {
-    "id": "3117.png",
-    "name": "Botas de Movilidad",
-    "tags": [
-      "Boots"
-    ],
-    "gold": 1000,
-    "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3117.png"
-  },
-  {
-    "id": "3118.png",
+    "id": "3118",
     "name": "Maldad",
     "tags": [
       "SpellDamage",
@@ -604,7 +595,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3118.png"
   },
   {
-    "id": "3119.png",
+    "id": "3119",
     "name": "Umbral del Invierno",
     "tags": [
       "Health",
@@ -615,7 +606,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3119.png"
   },
   {
-    "id": "3124.png",
+    "id": "3124",
     "name": "Espadafuria de Guinsoo",
     "tags": [
       "Damage",
@@ -627,7 +618,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3124.png"
   },
   {
-    "id": "3135.png",
+    "id": "3135",
     "name": "Báculo del Vacío",
     "tags": [
       "MagicPenetration",
@@ -637,7 +628,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3135.png"
   },
   {
-    "id": "3137.png",
+    "id": "3137",
     "name": "Criptorretoño",
     "tags": [
       "SpellDamage",
@@ -648,7 +639,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3137.png"
   },
   {
-    "id": "3139.png",
+    "id": "3139",
     "name": "Cimitarra Mercurial",
     "tags": [
       "SpellBlock",
@@ -662,7 +653,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3139.png"
   },
   {
-    "id": "3142.png",
+    "id": "3142",
     "name": "Espada Fantasma de Youmuu",
     "tags": [
       "Damage",
@@ -674,7 +665,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3142.png"
   },
   {
-    "id": "3143.png",
+    "id": "3143",
     "name": "Presagio de Randuin",
     "tags": [
       "Health",
@@ -686,7 +677,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3143.png"
   },
   {
-    "id": "3146.png",
+    "id": "3146",
     "name": "Sablepistola Hextech",
     "tags": [
       "Damage",
@@ -699,7 +690,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3146.png"
   },
   {
-    "id": "3152.png",
+    "id": "3152",
     "name": "Cinturón Cohete Hextech",
     "tags": [
       "Health",
@@ -713,7 +704,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3152.png"
   },
   {
-    "id": "3153.png",
+    "id": "3153",
     "name": "Espada del Rey Arruinado",
     "tags": [
       "Damage",
@@ -726,7 +717,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3153.png"
   },
   {
-    "id": "3156.png",
+    "id": "3156",
     "name": "Fauces de Malmortius",
     "tags": [
       "SpellBlock",
@@ -739,7 +730,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3156.png"
   },
   {
-    "id": "3157.png",
+    "id": "3157",
     "name": "Reloj de Arena de Zhonya",
     "tags": [
       "Armor",
@@ -750,7 +741,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3157.png"
   },
   {
-    "id": "3158.png",
+    "id": "3158",
     "name": "Botas Jonias de la Lucidez",
     "tags": [
       "Boots",
@@ -760,7 +751,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3158.png"
   },
   {
-    "id": "3161.png",
+    "id": "3161",
     "name": "Lanza de Shojin",
     "tags": [
       "Health",
@@ -771,7 +762,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3161.png"
   },
   {
-    "id": "3165.png",
+    "id": "3165",
     "name": "Morellonomicón",
     "tags": [
       "Health",
@@ -783,7 +774,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3165.png"
   },
   {
-    "id": "3168.png",
+    "id": "3168",
     "name": "Camino Inmortal",
     "tags": [
       "LifeSteal",
@@ -794,7 +785,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3168.png"
   },
   {
-    "id": "3170.png",
+    "id": "3170",
     "name": "Botas de Marcha Rápida",
     "tags": [
       "Boots"
@@ -803,7 +794,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3170.png"
   },
   {
-    "id": "3171.png",
+    "id": "3171",
     "name": "Botas de Lucidez Carmesí ",
     "tags": [
       "CooldownReduction",
@@ -813,7 +804,19 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3171.png"
   },
   {
-    "id": "3174.png",
+    "id": "3173",
+    "name": "Trituradoras Aceradas",
+    "tags": [
+      "SpellBlock",
+      "Boots",
+      "Tenacity",
+      "MagicResist"
+    ],
+    "gold": 1250,
+    "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3173.png"
+  },
+  {
+    "id": "3174",
     "name": "Blindadas de Avance ",
     "tags": [
       "Armor",
@@ -823,7 +826,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3174.png"
   },
   {
-    "id": "3175.png",
+    "id": "3175",
     "name": "Zapatos de Lanzahechizos",
     "tags": [
       "Boots",
@@ -833,7 +836,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3175.png"
   },
   {
-    "id": "3179.png",
+    "id": "3179",
     "name": "Espada de la Penumbra",
     "tags": [
       "Damage",
@@ -846,7 +849,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3179.png"
   },
   {
-    "id": "3181.png",
+    "id": "3181",
     "name": "Rompecascos",
     "tags": [
       "Health",
@@ -857,7 +860,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3181.png"
   },
   {
-    "id": "3190.png",
+    "id": "3190",
     "name": "Relicario de los Solari de Hierro",
     "tags": [
       "Health",
@@ -872,7 +875,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3190.png"
   },
   {
-    "id": "3222.png",
+    "id": "3222",
     "name": "Bendición de Mikael",
     "tags": [
       "Health",
@@ -886,7 +889,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3222.png"
   },
   {
-    "id": "3302.png",
+    "id": "3302",
     "name": "Terminus",
     "tags": [
       "Damage",
@@ -899,7 +902,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3302.png"
   },
   {
-    "id": "3504.png",
+    "id": "3504",
     "name": "Pebetero Ardiente",
     "tags": [
       "AttackSpeed",
@@ -911,7 +914,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3504.png"
   },
   {
-    "id": "3508.png",
+    "id": "3508",
     "name": "Saqueador de Esencias",
     "tags": [
       "Damage",
@@ -925,7 +928,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3508.png"
   },
   {
-    "id": "3742.png",
+    "id": "3742",
     "name": "Placa del Hombre Muerto",
     "tags": [
       "Health",
@@ -937,7 +940,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3742.png"
   },
   {
-    "id": "3748.png",
+    "id": "3748",
     "name": "Hidra Titánica",
     "tags": [
       "Health",
@@ -949,7 +952,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3748.png"
   },
   {
-    "id": "3814.png",
+    "id": "3814",
     "name": "Filo de la Noche",
     "tags": [
       "Health",
@@ -960,7 +963,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3814.png"
   },
   {
-    "id": "4005.png",
+    "id": "4005",
     "name": "Mandato Imperial",
     "tags": [
       "SpellDamage",
@@ -972,7 +975,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4005.png"
   },
   {
-    "id": "4401.png",
+    "id": "4401",
     "name": "Fuerza de la Naturaleza",
     "tags": [
       "Health",
@@ -983,7 +986,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4401.png"
   },
   {
-    "id": "4628.png",
+    "id": "4628",
     "name": "Enfoque al Horizonte",
     "tags": [
       "SpellDamage",
@@ -993,7 +996,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4628.png"
   },
   {
-    "id": "4629.png",
+    "id": "4629",
     "name": "Impulso Cósmico",
     "tags": [
       "Health",
@@ -1005,7 +1008,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4629.png"
   },
   {
-    "id": "4633.png",
+    "id": "4633",
     "name": "Agrietador",
     "tags": [
       "Health",
@@ -1017,7 +1020,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4633.png"
   },
   {
-    "id": "4645.png",
+    "id": "4645",
     "name": "Lumbría",
     "tags": [
       "SpellDamage",
@@ -1027,7 +1030,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4645.png"
   },
   {
-    "id": "4646.png",
+    "id": "4646",
     "name": "Descarga Tormentosa",
     "tags": [
       "SpellDamage",
@@ -1039,7 +1042,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4646.png"
   },
   {
-    "id": "6333.png",
+    "id": "6333",
     "name": "Danza de la Muerte",
     "tags": [
       "Armor",
@@ -1050,7 +1053,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6333.png"
   },
   {
-    "id": "6609.png",
+    "id": "6609",
     "name": "Sierraespada Quimpunk",
     "tags": [
       "Health",
@@ -1062,7 +1065,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6609.png"
   },
   {
-    "id": "6610.png",
+    "id": "6610",
     "name": "Cielo Desgarrado",
     "tags": [
       "Health",
@@ -1074,7 +1077,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6610.png"
   },
   {
-    "id": "6616.png",
+    "id": "6616",
     "name": "Báculo de Agua Fluyente",
     "tags": [
       "SpellDamage",
@@ -1086,7 +1089,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6616.png"
   },
   {
-    "id": "6617.png",
+    "id": "6617",
     "name": "Renovador de Piedra Lunar",
     "tags": [
       "Health",
@@ -1099,7 +1102,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6617.png"
   },
   {
-    "id": "6620.png",
+    "id": "6620",
     "name": "Ecos de Helia",
     "tags": [
       "Health",
@@ -1112,7 +1115,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6620.png"
   },
   {
-    "id": "6621.png",
+    "id": "6621",
     "name": "Esfera del Amanecer",
     "tags": [
       "SpellDamage",
@@ -1122,7 +1125,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6621.png"
   },
   {
-    "id": "6631.png",
+    "id": "6631",
     "name": "Rompeavances",
     "tags": [
       "Health",
@@ -1134,7 +1137,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6631.png"
   },
   {
-    "id": "6653.png",
+    "id": "6653",
     "name": "El Tormento de Liandry",
     "tags": [
       "Health",
@@ -1144,7 +1147,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6653.png"
   },
   {
-    "id": "6655.png",
+    "id": "6655",
     "name": "Eco de Luden",
     "tags": [
       "SpellDamage",
@@ -1156,7 +1159,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6655.png"
   },
   {
-    "id": "6657.png",
+    "id": "6657",
     "name": "Vara de las Edades",
     "tags": [
       "Health",
@@ -1169,7 +1172,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6657.png"
   },
   {
-    "id": "6662.png",
+    "id": "6662",
     "name": "Guantelete del Hijo del Hielo",
     "tags": [
       "Health",
@@ -1183,7 +1186,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6662.png"
   },
   {
-    "id": "6664.png",
+    "id": "6664",
     "name": "Resplandor Vacío",
     "tags": [
       "Health",
@@ -1197,7 +1200,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6664.png"
   },
   {
-    "id": "6665.png",
+    "id": "6665",
     "name": "Jak'Sho, el Proteico",
     "tags": [
       "Health",
@@ -1209,7 +1212,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6665.png"
   },
   {
-    "id": "6672.png",
+    "id": "6672",
     "name": "Matakrakens",
     "tags": [
       "Damage",
@@ -1221,7 +1224,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6672.png"
   },
   {
-    "id": "6673.png",
+    "id": "6673",
     "name": "Arcoescudo Inmortal",
     "tags": [
       "Damage",
@@ -1231,7 +1234,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6673.png"
   },
   {
-    "id": "6675.png",
+    "id": "6675",
     "name": "Cuchilla Rauda de Navori",
     "tags": [
       "CriticalStrike",
@@ -1242,7 +1245,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6675.png"
   },
   {
-    "id": "6676.png",
+    "id": "6676",
     "name": "El Coleccionista",
     "tags": [
       "Damage",
@@ -1253,7 +1256,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6676.png"
   },
   {
-    "id": "6692.png",
+    "id": "6692",
     "name": "Eclipse",
     "tags": [
       "Damage",
@@ -1264,7 +1267,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6692.png"
   },
   {
-    "id": "6694.png",
+    "id": "6694",
     "name": "Rencor de Serylda",
     "tags": [
       "Damage",
@@ -1276,7 +1279,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6694.png"
   },
   {
-    "id": "6695.png",
+    "id": "6695",
     "name": "Colmillo de Serpiente",
     "tags": [
       "Damage",
@@ -1286,7 +1289,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6695.png"
   },
   {
-    "id": "6696.png",
+    "id": "6696",
     "name": "Arco Axiomático",
     "tags": [
       "Damage",
@@ -1297,7 +1300,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6696.png"
   },
   {
-    "id": "6697.png",
+    "id": "6697",
     "name": "Arrogancia",
     "tags": [
       "Damage",
@@ -1310,7 +1313,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6697.png"
   },
   {
-    "id": "6698.png",
+    "id": "6698",
     "name": "Hidra Profana",
     "tags": [
       "Damage",
@@ -1323,7 +1326,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6698.png"
   },
   {
-    "id": "6699.png",
+    "id": "6699",
     "name": "Cicloespada Voltaica",
     "tags": [
       "Damage",
@@ -1336,7 +1339,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6699.png"
   },
   {
-    "id": "8010.png",
+    "id": "8010",
     "name": "Maldición de la Vampiresa",
     "tags": [
       "Health",
@@ -1348,7 +1351,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/8010.png"
   },
   {
-    "id": "8020.png",
+    "id": "8020",
     "name": "Máscara Abisal",
     "tags": [
       "Health",
@@ -1361,7 +1364,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/8020.png"
   },
   {
-    "id": "322065.png",
+    "id": "322065",
     "name": "Canto de Guerra de Shurelya",
     "tags": [
       "SpellDamage",
@@ -1375,7 +1378,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/322065.png"
   },
   {
-    "id": "322526.png",
+    "id": "322526",
     "name": "Tiara Susurrante",
     "tags": [
       "Health",
@@ -1386,7 +1389,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/322526.png"
   },
   {
-    "id": "323003.png",
+    "id": "323003",
     "name": "Báculo del Arcángel",
     "tags": [
       "SpellDamage",
@@ -1397,7 +1400,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/323003.png"
   },
   {
-    "id": "323004.png",
+    "id": "323004",
     "name": "Manamune",
     "tags": [
       "Damage",
@@ -1410,7 +1413,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/323004.png"
   },
   {
-    "id": "323050.png",
+    "id": "323050",
     "name": "Convergencia de Zeke",
     "tags": [
       "Health",
@@ -1422,7 +1425,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/323050.png"
   },
   {
-    "id": "323075.png",
+    "id": "323075",
     "name": "Cota de Espinas",
     "tags": [
       "Health",
@@ -1432,7 +1435,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/323075.png"
   },
   {
-    "id": "323107.png",
+    "id": "323107",
     "name": "Redención",
     "tags": [
       "SpellDamage",
@@ -1444,7 +1447,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/323107.png"
   },
   {
-    "id": "323109.png",
+    "id": "323109",
     "name": "Promesa del Caballero",
     "tags": [
       "Health",
@@ -1459,7 +1462,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/323109.png"
   },
   {
-    "id": "323110.png",
+    "id": "323110",
     "name": "Corazón de Hielo",
     "tags": [
       "Armor",
@@ -1472,7 +1475,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/323110.png"
   },
   {
-    "id": "323119.png",
+    "id": "323119",
     "name": "Umbral del Invierno",
     "tags": [
       "Health",
@@ -1483,7 +1486,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/323119.png"
   },
   {
-    "id": "323190.png",
+    "id": "323190",
     "name": "Relicario de los Solari de Hierro",
     "tags": [
       "Health",
@@ -1498,7 +1501,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/323190.png"
   },
   {
-    "id": "323222.png",
+    "id": "323222",
     "name": "Bendición de Mikael",
     "tags": [
       "Health",
@@ -1512,7 +1515,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/323222.png"
   },
   {
-    "id": "323504.png",
+    "id": "323504",
     "name": "Pebetero Ardiente",
     "tags": [
       "AttackSpeed",
@@ -1524,7 +1527,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/323504.png"
   },
   {
-    "id": "324005.png",
+    "id": "324005",
     "name": "Mandato Imperial",
     "tags": [
       "SpellDamage",
@@ -1536,7 +1539,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/324005.png"
   },
   {
-    "id": "326616.png",
+    "id": "326616",
     "name": "Báculo de Agua Fluyente",
     "tags": [
       "SpellDamage",
@@ -1548,7 +1551,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/326616.png"
   },
   {
-    "id": "326617.png",
+    "id": "326617",
     "name": "Renovador de Piedra Lunar",
     "tags": [
       "Health",
@@ -1561,7 +1564,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/326617.png"
   },
   {
-    "id": "326620.png",
+    "id": "326620",
     "name": "Ecos de Helia",
     "tags": [
       "Health",
@@ -1574,7 +1577,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/326620.png"
   },
   {
-    "id": "326621.png",
+    "id": "326621",
     "name": "Esfera del Amanecer",
     "tags": [
       "SpellDamage",
@@ -1584,7 +1587,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/326621.png"
   },
   {
-    "id": "326657.png",
+    "id": "326657",
     "name": "Vara de las Edades",
     "tags": [
       "Health",
@@ -1597,7 +1600,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/326657.png"
   },
   {
-    "id": "328020.png",
+    "id": "328020",
     "name": "Máscara Abisal",
     "tags": [
       "Health",
@@ -1610,7 +1613,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/328020.png"
   },
   {
-    "id": "663039.png",
+    "id": "663039",
     "name": "Juicio de Atma",
     "tags": [
       "Health",
@@ -1621,7 +1624,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/663039.png"
   },
   {
-    "id": "663056.png",
+    "id": "663056",
     "name": "La Corona del Rey Demonio",
     "tags": [
       "Health",
@@ -1636,7 +1639,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/663056.png"
   },
   {
-    "id": "663058.png",
+    "id": "663058",
     "name": "Escudo de Roca Fundida",
     "tags": [
       "Health",
@@ -1646,7 +1649,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/663058.png"
   },
   {
-    "id": "663059.png",
+    "id": "663059",
     "name": "Manto de la Noche Estrellada",
     "tags": [
       "Health",
@@ -1656,7 +1659,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/663059.png"
   },
   {
-    "id": "663060.png",
+    "id": "663060",
     "name": "Espada de los Dioses",
     "tags": [
       "Damage",
@@ -1667,7 +1670,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/663060.png"
   },
   {
-    "id": "663146.png",
+    "id": "663146",
     "name": "Sablepistola Hextech",
     "tags": [
       "Damage",
@@ -1680,7 +1683,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/663146.png"
   },
   {
-    "id": "663172.png",
+    "id": "663172",
     "name": "Céfiro",
     "tags": [
       "AttackSpeed",
@@ -1693,7 +1696,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/663172.png"
   },
   {
-    "id": "663193.png",
+    "id": "663193",
     "name": "Armadura Pétrea",
     "tags": [
       "SpellBlock",
@@ -1706,7 +1709,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/663193.png"
   },
   {
-    "id": "664011.png",
+    "id": "664011",
     "name": "Espada del Amanecer Floreciente",
     "tags": [
       "Health",
@@ -1719,7 +1722,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/664011.png"
   },
   {
-    "id": "664644.png",
+    "id": "664644",
     "name": "Corona de la Reina Fragmentada",
     "tags": [
       "Health",
@@ -1731,7 +1734,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/664644.png"
   },
   {
-    "id": "667101.png",
+    "id": "667101",
     "name": "Espada del Apostador",
     "tags": [
       "Damage",
@@ -1744,7 +1747,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/667101.png"
   },
   {
-    "id": "667109.png",
+    "id": "667109",
     "name": "Crueldad",
     "tags": [
       "Armor",
@@ -1755,7 +1758,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/667109.png"
   },
   {
-    "id": "667112.png",
+    "id": "667112",
     "name": "Caníbal",
     "tags": [
       "Damage",
@@ -1767,7 +1770,7 @@ export const items = [
     "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/667112.png"
   },
   {
-    "id": "667666.png",
+    "id": "667666",
     "name": "El Coleccionista",
     "tags": [
       "Damage",

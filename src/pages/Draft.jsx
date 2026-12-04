@@ -138,9 +138,9 @@ export default function Draft() {
                 }
             }
 
-            // --- SELECCIÓN DE BOTAS (BLINDADO) ---
-             let botaElegida;
-            const midBootIds = ["3172.png", "3170.png", "3173.png", "3175.png", "3171.png", "3174.png"];
+            // --- SELECCIÓN DE BOTAS (IDs sin .png) ---
+            let botaElegida;
+            const midBootIds = ["3172", "3170", "3173", "3175", "3171", "3174"];
 
             if (rol === "MID") {
                 const botasMidDisponibles = botasDisponibles.filter(b => midBootIds.includes(b.id));
@@ -150,9 +150,9 @@ export default function Draft() {
                     botaElegida = elegirSinRepetir(botasDisponibles, 1)[0];
                 }
             } else if (rol === "ADC" || mejorCampeon.damage === "AD") {
-                botaElegida = botasDisponibles.find(b => b.id === "3006.png" || b.id === "3047.png") || elegirSinRepetir(botasDisponibles, 1)[0];
+                botaElegida = botasDisponibles.find(b => b.id === "3006" || b.id === "3047") || elegirSinRepetir(botasDisponibles, 1)[0];
             } else if (mejorCampeon.damage === "AP") {
-                botaElegida = botasDisponibles.find(b => b.id === "3168.png" || b.id === "3158.png") || elegirSinRepetir(botasDisponibles, 1)[0];
+                botaElegida = botasDisponibles.find(b => b.id === "3168" || b.id === "3158") || elegirSinRepetir(botasDisponibles, 1)[0];
             } else {
                 botaElegida = elegirSinRepetir(botasDisponibles, 1)[0];
             }
@@ -175,7 +175,7 @@ export default function Draft() {
 
             const buildLegendarios = elegirSinRepetir(poolItems, cantidadLegendarios);
             
-            // 🚨 ACÁ ESTÁ LA MAGIA: .filter(Boolean) elimina cualquier "undefined" de la lista
+            // Magia prro mira nomas: .filter(Boolean) elimina cualquier "undefined" de la lista
             const buildCompleta = [botaElegida, ...buildLegendarios, ...itemsEspeciales].filter(Boolean);
 
             // --- LÓGICA DE RUNAS ---

@@ -3,7 +3,7 @@ export const champions = [
     "id": "Aatrox",
     "name": "Aatrox",
     "title": "la Espada Darkin",
-    "role": "TOP",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -33,7 +33,7 @@ export const champions = [
     "id": "Akali",
     "name": "Akali",
     "title": "la Asesina Furtiva",
-    "role": "JUNGLE",
+    "role": "MID",
     "damage": "AD",
     "type": "Asesino",
     "estilos": [
@@ -80,7 +80,7 @@ export const champions = [
     "id": "Ambessa",
     "name": "Ambessa",
     "title": "La Matriarca de la Guerra",
-    "role": "JUNGLE",
+    "role": "MID",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -234,7 +234,7 @@ export const champions = [
     "id": "Belveth",
     "name": "Bel'Veth",
     "title": "la Emperatriz del Vacío",
-    "role": "JUNGLE",
+    "role": "TOP",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -386,7 +386,7 @@ export const champions = [
     "id": "Darius",
     "name": "Darius",
     "title": "la mano de Noxus",
-    "role": "TOP",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -401,7 +401,7 @@ export const champions = [
     "id": "Diana",
     "name": "Diana",
     "title": "el Desdén de la Luna",
-    "role": "MID",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -431,7 +431,7 @@ export const champions = [
     "id": "DrMundo",
     "name": "Dr. Mundo",
     "title": "el Loco de Zaun",
-    "role": "JUNGLE",
+    "role": "TOP",
     "damage": "AD",
     "type": "Tanque",
     "estilos": [
@@ -529,7 +529,7 @@ export const champions = [
     "id": "Fiora",
     "name": "Fiora",
     "title": "la Gran Duelista",
-    "role": "MID",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -604,7 +604,7 @@ export const champions = [
     "id": "Gnar",
     "name": "Gnar",
     "title": "el Eslabón Perdido",
-    "role": "JUNGLE",
+    "role": "TOP",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -662,7 +662,7 @@ export const champions = [
     "id": "Hecarim",
     "name": "Hecarim",
     "title": "la Sombra de la Guerra",
-    "role": "TOP",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -707,7 +707,7 @@ export const champions = [
     "id": "Illaoi",
     "name": "Illaoi",
     "title": "la Sacerdotisa del Kraken",
-    "role": "TOP",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -722,7 +722,7 @@ export const champions = [
     "id": "Irelia",
     "name": "Irelia",
     "title": "la Cuchilla Danzante",
-    "role": "JUNGLE",
+    "role": "MID",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -955,7 +955,7 @@ export const champions = [
     "id": "Kayn",
     "name": "Kayn",
     "title": "el Segador Sombrío",
-    "role": "JUNGLE",
+    "role": "MID",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -1045,7 +1045,7 @@ export const champions = [
     "id": "KSante",
     "name": "K'Sante",
     "title": "El Orgullo de Nazumah",
-    "role": "TOP",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Tanque",
     "estilos": [
@@ -1077,7 +1077,7 @@ export const champions = [
     "id": "LeeSin",
     "name": "Lee Sin",
     "title": "el Monje Ciego",
-    "role": "MID",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -1310,7 +1310,7 @@ export const champions = [
     "id": "MonkeyKing",
     "name": "Wukong",
     "title": "el Rey de los Monos",
-    "role": "JUNGLE",
+    "role": "TOP",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -1355,7 +1355,7 @@ export const champions = [
     "id": "Naafiri",
     "name": "Naafiri",
     "title": "la Sabueso de las Cien Mordidas",
-    "role": "JUNGLE",
+    "role": "MID",
     "damage": "AD",
     "type": "Asesino",
     "estilos": [
@@ -1385,7 +1385,7 @@ export const champions = [
     "id": "Nasus",
     "name": "Nasus",
     "title": "el Curador de las Arenas",
-    "role": "JUNGLE",
+    "role": "TOP",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -1447,7 +1447,7 @@ export const champions = [
     "id": "Nilah",
     "name": "Nilah",
     "title": "la Alegría Desatada",
-    "role": "JUNGLE",
+    "role": "MID",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -1462,7 +1462,7 @@ export const champions = [
     "id": "Nocturne",
     "name": "Nocturne",
     "title": "la Pesadilla Eterna",
-    "role": "MID",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -1539,7 +1539,7 @@ export const champions = [
     "id": "Pantheon",
     "name": "Pantheon",
     "title": "la Lanza Inquebrantable",
-    "role": "MID",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -1584,7 +1584,7 @@ export const champions = [
     "id": "Qiyana",
     "name": "Qiyana",
     "title": "La Emperatriz de los Elementos",
-    "role": "JUNGLE",
+    "role": "MID",
     "damage": "AD",
     "type": "Asesino",
     "estilos": [
@@ -1644,7 +1644,7 @@ export const champions = [
     "id": "RekSai",
     "name": "Rek'Sai",
     "title": "la Excavadora del Vacío",
-    "role": "TOP",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -1903,7 +1903,7 @@ export const champions = [
     "id": "Sion",
     "name": "Sion",
     "title": "el Coloso no Muerto",
-    "role": "JUNGLE",
+    "role": "TOP",
     "damage": "AD",
     "type": "Tanque",
     "estilos": [
@@ -1933,7 +1933,7 @@ export const champions = [
     "id": "Skarner",
     "name": "Skarner",
     "title": "El Soberano Primordial",
-    "role": "TOP",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Tanque",
     "estilos": [
@@ -2072,7 +2072,7 @@ export const champions = [
     "id": "Talon",
     "name": "Talon",
     "title": "la Sombra de la Navaja",
-    "role": "MID",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Asesino",
     "estilos": [
@@ -2166,7 +2166,7 @@ export const champions = [
     "id": "Tryndamere",
     "name": "Tryndamere",
     "title": "el Rey Bárbaro",
-    "role": "MID",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -2215,7 +2215,7 @@ export const champions = [
     "id": "Udyr",
     "name": "Udyr",
     "title": "el Cambiapieles",
-    "role": "JUNGLE",
+    "role": "TOP",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -2230,7 +2230,7 @@ export const champions = [
     "id": "Urgot",
     "name": "Urgot",
     "title": "el Temerario",
-    "role": "JUNGLE",
+    "role": "TOP",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -2384,7 +2384,7 @@ export const champions = [
     "id": "Volibear",
     "name": "Volibear",
     "title": "la Tormenta Implacable",
-    "role": "JUNGLE",
+    "role": "TOP",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -2474,7 +2474,7 @@ export const champions = [
     "id": "Yone",
     "name": "Yone",
     "title": "el Imborrable",
-    "role": "MID",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -2534,7 +2534,7 @@ export const champions = [
     "id": "Zaahen",
     "name": "Zaahen",
     "title": "El Incorrupto",
-    "role": "TOP",
+    "role": "JUNGLE",
     "damage": "AD",
     "type": "Luchador",
     "estilos": [
@@ -2562,7 +2562,7 @@ export const champions = [
     "id": "Zed",
     "name": "Zed",
     "title": "el Maestro de las Sombras",
-    "role": "JUNGLE",
+    "role": "MID",
     "damage": "AD",
     "type": "Asesino",
     "estilos": [

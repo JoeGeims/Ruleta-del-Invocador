@@ -33,49 +33,46 @@ async function descargarDatos() {
             if (danio === "AP") estilos.push("AP");
 
             return { 
-                id: champ.id, 
-                name: champ.name, 
-                title: champ.title, 
-                role: rol, 
-                damage: danio, 
-                type: tipoEspañol, 
-                estilos: estilos, 
-                partype: champ.partype, 
+                id: champ.id, name: champ.name, title: champ.title, role: rol, damage: danio, type: tipoEspañol, estilos: estilos, partype: champ.partype, 
                 imageUrl: `https://ddragon.leagueoflegends.com/cdn/${ultimaVersion}/img/champion/${champ.id}.png` 
             };
         });
 
         fs.writeFileSync(path.join(process.cwd(), 'src', 'data', 'champions.js'), `export const champions = ${JSON.stringify(campeonesLimpios, null, 2)};\n`);
         
-        // --- ÍTEMS ---
+        // --- ÍTEMS (Lógica mejorada) ---
+        console.log("Descargando y filtrando ítems...");
         const resItems = await fetch(`https://ddragon.leagueoflegends.com/cdn/${ultimaVersion}/data/es_MX/item.json`);
         const dataItems = await resItems.json();
-        const itemsArray = Object.values(dataItems.data);
+        const itemsArray = Object.entries(dataItems.data);
 
-        // IDs permitidos SOLO para botas (Tier 2 y Tier 3)
-        const validBootIds = ["3006", "3047", "3111", "3117", "3158", "3168", "3170", "3174", "3175", "3171", "3172", "3173"];
-        // IDs de ítems eliminados (Céfiro, Arena, etc.)
-        const removedItemIds = ["3172", "3173", "447109", "447112", "443056"]; // Ojo: 3172 y 3173 son botas mejoradas, no los borres si las querés
+        const excludedItemIds = new Set(["447109", "447112", "443056"]); // Objetos de Arena
+        const validBootIds = new Set(["3006", "3047", "3111", "3117", "3158", "3168", "3170", "3171", "3172", "3173", "3174", "3175"]);
 
-        const itemsLimpios = itemsArray.filter(item => {
-            const itemId = item.image.full.split('.')[0];
-            if (removedItemIds.includes(itemId)) return false;
-            if (item.tags.includes("Boots")) {
-                if (!validBootIds.includes(itemId)) return false;
-                return true;
-            }
-            return (item.gold.total > 2000) && item.gold.purchasable && !item.tags.includes("Consumable") && !item.requiredAlly && item.maps["11"] === true;
-        }).map(item => ({
-            id: item.image.full, // Mantenemos el ID como texto (ej. "3006.png")
-            name: item.name,
-            tags: item.tags || [],
-            gold: item.gold.total,
-            imageUrl: `https://ddragon.leagueoflegends.com/cdn/${ultimaVersion}/img/item/${item.image.full}`
-        }));
+        const itemsLimpios = itemsArray
+            .filter(([id, item]) => {
+                if (excludedItemIds.has(id)) return false;
+                if (item.maps?.["11"] !== true) return false; // Solo Grieta
+                if (item.inStore === false || item.hideFromAll === true) return false;
+                if (item.gold?.purchasable !== true) return false;
+                if (item.requiredAlly || item.requiredChampion) return false;
+
+                if (item.tags?.includes("Boots")) return validBootIds.has(id);
+
+                return (item.gold.total > 2000 && !item.tags?.includes("Consumable"));
+            })
+            .map(([id, item]) => ({
+                id: id, // Guardamos el ID puro en lugar de ".png"
+                name: item.name,
+                tags: item.tags || [],
+                gold: item.gold.total,
+                imageUrl: `https://ddragon.leagueoflegends.com/cdn/${ultimaVersion}/img/item/${item.image.full}`
+            }));
 
         fs.writeFileSync(path.join(process.cwd(), 'src', 'data', 'items.js'), `export const items = ${JSON.stringify(itemsLimpios, null, 2)};\n`);
 
-        // --- RUNAS (Extraídas de Data Dragon) ---
+        // --- RUNAS ---
+        console.log("Descargando y filtrando runas...");
         const resRunas = await fetch(`https://ddragon.leagueoflegends.com/cdn/${ultimaVersion}/data/es_MX/runesReforged.json`);
         const dataRunas = await resRunas.json();
         
@@ -94,7 +91,7 @@ async function descargarDatos() {
 
         fs.writeFileSync(path.join(process.cwd(), 'src', 'data', 'runas.js'), `export const runas = ${JSON.stringify(runasArray, null, 2)};\n`);
 
-        console.log(`Éxito! ${campeonesLimpios.length} campeones, ${itemsLimpios.length} ítems y ${runasArray.length} runas.`);
+        console.log(`Éxito! ${campeonesLimpios.length} campeones, ${itemsLimpios.length} ítems, ${runasArray.length} runas.`);
 
     } catch (error) {
         console.error("Error:", error);

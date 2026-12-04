@@ -3,7 +3,7 @@
 Generador aleatorio de campeones, roles/estilos y builds para **League of Legends**, pensado para salir de lo de siempre, probar combinaciones distintas y armar partidas con amigos o en solitario.
 
 ## Demo en vivo
-Enlace de despliegue actual: https://ruleta-del-invocador.jorgedios03.workers.dev
+Enlace de despliegue actual: https://ruleta-del-invocador.joegeims.workers.dev
 
 ## Qué tiene
 - **Ruleta de campeones:** sorteo aleatorio para elegir campeón sin darle tantas vueltas al lobby.
